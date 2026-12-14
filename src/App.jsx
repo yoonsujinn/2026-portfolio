@@ -19,15 +19,38 @@ const scrEventClassName = ["home", "about", "project", "contact"];
 
 function App() {
   const scrEventRefs = useRef([]);
-
   useEffect(() => {
-    const handleScroll = () => {
-      scrEventRefs.current.forEach((el, i) => {});
+    let homeLect;
+    let aboutLect;
+    let projectLect;
+    let contactLect;
+
+    // 요소 크기 측정
+    let eleScale = () => {
+      scrEventRefs.current.forEach((el, i) => {
+        if (el.classList.contains("home")) {
+          homeLect = el.getBoundingClientRect();
+        } else if (el.classList.contains("about")) {
+          aboutLect = el.getBoundingClientRect();
+        } else if (el.classList.contains("project")) {
+          projectLect = el.getBoundingClientRect();
+        } else if (el.classList.contains("contact")) {
+          contactLect = el.getBoundingClientRect();
+        }
+      });
     };
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    window.addEventListener("resize", () => {
+      eleScale();
+    });
   }, []);
+
+  // const handleScroll = () => {
+  // scrEventRefs.current.[0]
+  // };
+
+  // window.addEventListener("scroll", handleScroll);
+  // return () => window.removeEventListener("scroll", handleScroll);
 
   return (
     <div className="app_wrap">

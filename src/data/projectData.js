@@ -94,7 +94,7 @@ export const projectData = [
         name: "행운 회전판",
         git: "https://github.com/yoonsujinn/tiny_projects/tree/main/zz_LuckyWheel",
         view: "https://yoonsujinn.github.io/tiny_projects/zz_LuckyWheel/LuckyWheel.html",
-        desc: "버튼으로 회전판을 동작시키고, 정지 시 각도에 따라 결과가 결정되도록 구현한 페이지입니다.",
+        desc: "버튼으로 회전판을 동작시키고,\n정지 시 각도에 따라 결과가 결정되도록\n구현한 페이지입니다.",
       },
 
       {
