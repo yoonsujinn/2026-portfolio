@@ -126,10 +126,12 @@
   }
   .homeWrap h1 {
     font-size: 2.3rem;
+    width: 20rem;
   }
   .homeWrap h2,
   .homeWrap > p {
     font-size: 1rem;
+    width: 16rem;
   }
 
   .aboutWrap > h1 {
@@ -277,7 +279,7 @@
   }
   .aboutButtonWrap {
     gap: 5px;
-    margin: 1rem 2rem;
+    margin: 1rem;
   }
   .mainProjectWrap {
     padding: 0.5rem;
@@ -293,7 +295,7 @@
     background-size: 23.6rem;
   }
   .pjBox.space-quiz-project .img {
-    background-size: 20.5rem;
+    background-size: 23.1rem;
   }
   .pjBox.greenCard .img {
     background-size: 20.1rem;
@@ -329,22 +331,22 @@
   }
 
   .subPjBox.subPjBox_portfolio2024 .subPjImg {
-    background-size: 18rem;
+    background-size: 23rem;
   }
   .subPjBox.subPjBox_greenCardSupport .subPjImg {
     background-size: 18.5rem;
   }
   .subPjBox.subPjBox_listUI .subPjImg {
-    background-size: 17rem;
+    background-size: 20rem;
   }
   .subPjBox.subPjBox_clipPath .subPjImg {
-    background-size: 18rem;
+    background-size: 30rem;
   }
   .subPjBox.subPjBox_luckyWheel .subPjImg {
-    background-size: 17.5rem;
+    background-size: 27.5rem;
   }
   .subPjBox.subPjBox_findTheNumber .subPjImg {
-    background-size: 17.5rem;
+    background-size: 31rem;
   }
   .iconBox:after {
     content: none;

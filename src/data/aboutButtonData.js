@@ -31,5 +31,9 @@ export const aboutButtonData = {
       name: "Illustrator",
       desc: "기본적인 편집 및\n활용이 가능합니다.",
     },
+    {
+      name: "Figma",
+      desc: "기본적인 편집 및\n활용이 가능합니다.",
+    },
   ],
 };
