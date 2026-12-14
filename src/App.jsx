@@ -1,6 +1,7 @@
 import "./App.css";
 
 import {useRef, useEffect} from "react";
+// import {useMouseScroll} from "./hooks/useMouseScroll";
 
 // 컴포넌트 ---------------------
 import Header from "./components/Header";
